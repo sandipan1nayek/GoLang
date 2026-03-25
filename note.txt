@@ -1,0 +1,17 @@
+* if we use any function from a package without importing it, go automatically import that package during save file
+* if we want to know any commant about go from the documentation we run ' go help ' in the terminal
+* go is a compiled language, but unlike java it don't need any VM installed in the machine
+* the executable file of go program is different for different OS
+* The go.mod file declares the module's name, 
+  which is typically the import path for the root directory of the module. 
+* go has a special error problem "declared and not used: {variable name}", 
+  that means you have to use atleast once after declaring a variable
+
+* fmt provides advanced formatting capabilities (e.g., %T, %d, %s) and 
+  is suitable for structured, readable, and production-quality output, 
+  while print is limited to plain strings or values.
+
+* Limitations of print and println:
+    1)No formatting support (e.g., %T, %d).
+    2)Primarily for debugging, not recommended for production code.
+    3)Limited to basic output without flexibility for structured or formatted data.
