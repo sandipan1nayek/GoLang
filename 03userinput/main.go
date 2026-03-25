@@ -1,5 +1,8 @@
 package main
 
-func main(){
-	print("helllllllllllllllllllllllllllllllllllllloooooooooooooooooooooooooooo")
+import "fmt"
+
+func main() {
+	welcome := "done"
+	fmt.Println(welcome)
 }

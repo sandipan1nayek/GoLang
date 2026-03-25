@@ -37,7 +37,7 @@ func main() {
 	var p *int       // Default value is nil
 	fmt.Println(i, b, s, p)
 
-	// implicit type : ability to decalte and initialize a variable without explicitly specifying its type
+	// implicit type : ability to declare and initialize a variable without explicitly specifying its type
 	var website = "https://www.youtube.com/watch?v=9fYqg6uo-UU&list=PLRAV69dS1uWQGDQoBYMZWKjzuhCaOnBpa&index=6"
 	fmt.Printf("\n%s \n\n", website)	
 
